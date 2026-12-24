@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Input field style</title>
+
+
+</head>
+<body>
+    <h1>Input Field Style </h1>
+    <input type = "text" id="user" placeholder="enter ur name">
+    <br>
+    <button onclick="HandelStyle()">Update Style</button>
+    <br>
+    <br>
+    <input oninput="handelwidth(event)" type ="range" step="10" max="300" min="50">
+    <br>
+    <input oninput="handelMargin(event)" type ="range" step="10" max="100" min="0">
+    <script>
+        document.getElementById("user").style.color="orange";
+        function HandelStyle(){
+        let inputElStyle = document.getElementById("user").style
+        inputElStyle.color="green";
+        inputElStyle.width="200px";
+        inputElStyle.height="50px";
+        console.log("handelStyle called");
+     }
+     function handelwidth(event){
+          console.log(event.target.value);
+          let width = event.target.value+"px"
+          let inputElStyle = document.getElementById("user").style.width=width
+     }
+     function handelMargin(event){
+        console.log(event,target.value);
+        
+     }
+    </script>
+</body>
+</html>
