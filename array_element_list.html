@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Element</title>
+</head>
+<body>
+    <h1>List of array items</h1>
+    <span >Element POsition</span>
+    <input type="text"  id="position" placeholder="enter position">
+    <br><br>
+    <span>Element value</span>
+    <input type="text"  id="value" placeholder="enter value">
+    <br><br>
+    <button onclick="addElement(event)">Display Items</button>
+    <ul id="list"></ul>
+    <script>
+        let users=["anil","sam","sidhu","peter"];
+        console.log(users);
+
+        function displayElement(event){
+            let val = document.getElementById('value').value;
+            let pos = document.getElementById('position').value;
+            if (pos && val){
+            user.splice(pos,0,val)
+            }
+            let list = document
+            list.innerHtml="";
+            for(let user of users){
+                // console.lof(user);
+                list.innerHtml += "<li>"+user+"</li>"
+                }
+        }
+    </script>
+</body>
+</html>
