@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Element</title>
+</head>
+<body>
+    <h1>Add Element</h1>
+    <span >Element POsition</span>
+    <input type="text"  id="position" placeholder="enter position">
+    <br><br>
+    <span>Element value</span>
+    <input type="text"  id="value" placeholder="enter value">
+    <br><br>
+    <button onclick="addElement(event)">Add Element</button>
+    <script>
+        let users=["anil","sam","sidhu"];
+        console.log(users);
+        // users.push("vinay")
+
+        //add element at start 
+        users.unshift("tonny")
+        console.log(users);
+
+        // add middle
+        users.splice(1,0,"anushka")
+
+        function addElement(event){
+            let val = document.getElementById('value').value;
+            let pos = document.getElementById('position').value;
+            users.splice(pos,0,val);
+            console.log(users);
+
+        }
+
+
+    </script>
+</body>
+</html>
